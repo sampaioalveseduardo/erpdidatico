@@ -1,0 +1,2 @@
+1,Celular,1000.5,14
+2,Notebook Dell Inspiron 15,4500.45,106
