@@ -1,0 +1,10 @@
+[2026-09-12 09:59:14] Usuário=admin - LOGIN - Papel=Admin
+[2026-09-12 09:59:31] Usuário=admin - LOGIN - Papel=Admin
+[2026-09-12 09:59:42] Usuário=admin - VENDA_PEDIDO - Pedido=Pedido 1, Cliente=1, Itens=1, Total=1000.5
+[2026-09-12 10:00:01] Usuário=admin - RELATORIO_INVENTARIO - Produtos=2
+[2026-09-12 10:01:00] Usuário=admin - LOGIN - Papel=Admin
+[2026-09-12 10:01:03] Usuário=admin - RELATORIO_INVENTARIO - Produtos=2
+[2026-09-12 10:02:03] Usuário=admin - LOGIN - Papel=Admin
+[2026-09-12 10:02:07] Usuário=admin - RELATORIO_INVENTARIO - Produtos=2
+[2026-09-12 10:03:44] Usuário=admin - LOGIN - Papel=Admin
+[2026-09-12 10:03:49] Usuário=admin - RELATORIO_INVENTARIO - Produtos=2
