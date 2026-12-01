@@ -1,0 +1,2 @@
+admin,-969161597,Admin
+operador,-322791138,Operador

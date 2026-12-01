@@ -1,0 +1,4 @@
+fb8f6cfe-1e65-4de4-a902-70090e0de133,1000.5,false,1,a receber
+81f21a15-3733-4700-b627-d7039d611014,100050.0,false,2,a pagar
+94e840d3-d224-4783-a93f-c2a172cbbd19,8502.45,false,1,a receber
+5d34255c-9a45-40ea-9f16-4f81eafc698e,57028.5,false,1,a receber
