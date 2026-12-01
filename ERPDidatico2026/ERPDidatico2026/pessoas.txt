@@ -1,5 +1,0 @@
-1,1,Rodrigo Tamae
-2,2,Eduardo Tamae
-3,3,Erika Tamae
-4,1,Ze 1
-5,1,Ze 2
